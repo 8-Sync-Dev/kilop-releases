@@ -8,12 +8,12 @@ KiLop is free for everyone, companies included. This does not cover selling KiLo
 
 ### Windows (PowerShell)
 `powershell
-irm https://get.8syncdev.com/install.ps1 | iex
+irm https://8syncdev.com/kilop/install.ps1 | iex
 `
 
 ### Linux (x86_64)
 `sh
-curl -fsSL https://get.8syncdev.com/install | sh
+curl -fsSL https://8syncdev.com/kilop/install.sh | sh
 `
 
 ### Direct Download Portal
