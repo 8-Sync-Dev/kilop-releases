@@ -1,6 +1,8 @@
 # KiLop (8sync) Official Binary Releases
 
-Prebuilt release binaries and SHA-256 checksums for **KiLop (8sync)** — the AI Agent OS by [8 Sync Dev](https://get.8syncdev.com/vi/kilop).
+Prebuilt release binaries and SHA-256 checksums for **KiLop (8sync)** — the AI Agent OS by [8 Sync Dev](https://8syncdev.com/en/kilop).
+
+KiLop is free for everyone, companies included. This does not cover selling KiLop itself, or a product or hosted service that is mainly KiLop.
 
 ## Quick Install
 
@@ -15,6 +17,6 @@ curl -fsSL https://get.8syncdev.com/install | sh
 `
 
 ### Direct Download Portal
-- https://get.8syncdev.com/vi/kilop
+- https://8syncdev.com/en/kilop
 - https://staging-8syncdev-gate-e852.encr.app/billing/kilop/download/windows
 - https://staging-8syncdev-gate-e852.encr.app/billing/kilop/download/linux
