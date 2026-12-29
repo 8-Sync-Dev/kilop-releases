@@ -18,5 +18,3 @@ curl -fsSL https://8syncdev.com/kilop/install.sh | sh
 
 ### Direct Download Portal
 - https://kilop.8syncdev.com/en
-- https://staging-8syncdev-gate-e852.encr.app/billing/kilop/download/windows
-- https://staging-8syncdev-gate-e852.encr.app/billing/kilop/download/linux
